@@ -26,7 +26,7 @@ const About: React.FC = () => {
             <div className="font-sans text-sm space-y-2 text-stone-600">
                 <p className="mb-0">Find me on <a href="https://github.com/glennon" className="font-medium text-[#1A2F25]">GitHub</a>.</p>
                 <p>Scientific publications available at <a href="https://www.researchgate.net/profile/Alan_Glennon" className="font-medium text-[#1A2F25]">ResearchGate</a>.</p>
-                <p>Email: glennon (at) gmail.com</p>
+                <p>Email: my last name (at) gmail.com</p>
             </div>
         </div>
       </div>

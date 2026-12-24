@@ -47,6 +47,15 @@ export const blogPosts: BlogPost[] = [
     content: (
       <div className="space-y-10">
         <section>
+          <div className="bg-[#fcf8f2] p-6 rounded-sm border border-[#eaddcf]">
+            <strong className="text-stone-800 uppercase tracking-widest text-xs block mb-2 font-bold">Update &mdash; 24 December 2026</strong>
+            <p className="text-[#44403C] font-light mb-0">
+              I am currently not soliciting angel investment opportunities and do not respond to unsolicited pitches. If you are building something promising with venture-scale ambitions, I suggest checking out my friends at <a href="https://www.ycombinator.com">ycombinator.com</a> and <a href="https://capitalx.company">capitalx.company</a>. <em className="text-stone-500">(The notes below are preserved from 2021 for historical context.)</em>
+            </p>
+          </div>
+        </section>
+
+        <section>
           <h3 className="text-2xl font-medium mb-4 font-serif text-[#1A2F25] italic">Biography</h3>
           <ul className="list-disc pl-5 space-y-2 marker:text-stone-300 text-[#44403C] font-light">
             <li>Name: Alan Glennon</li>
@@ -61,7 +70,7 @@ export const blogPosts: BlogPost[] = [
         <section>
           <h3 className="text-2xl font-medium mb-4 font-serif text-[#1A2F25] italic">Investing process</h3>
           <ul className="space-y-4 text-[#44403C] font-light">
-            <li className="pl-4 border-l border-stone-200"><strong className="text-[#1A2F25] font-medium font-serif block mb-1">Step 1</strong> Send an email with a memo or short deck. I love playing with demos. Be aware that I evaluate a lot of pitches. I write approximately five checks per year, and I invest in about 1 out of every 500 pitches. I may not be able to answer every email (I will do my best), but I certainly will read it.</li>
+            <li className="pl-4 border-l border-stone-200"><strong className="text-[#1A2F25] font-medium font-serif block mb-1">Step 1</strong> Following a warm introduction, send an email with a memo or short deck. I love playing with demos. Unsolicited pitch emails are ignored. Be aware that I evaluate a lot of pitches. I write approximately five checks per year, and I invest in about 1 out of every 500 pitches. I may not be able to answer every email (I will do my best), but I certainly will read introductions.</li>
             <li className="pl-4 border-l border-stone-200"><strong className="text-[#1A2F25] font-medium font-serif block mb-1">Step 2</strong> Discuss your company with me in a one-hour video meeting.</li>
             <li className="pl-4 border-l border-stone-200"><strong className="text-[#1A2F25] font-medium font-serif block mb-1">Step 3</strong> I will send you an email within 48 hours with an answer. A ‘no’ will come fast. Sometimes the response will be that I want to double check details or require additional diligence. The more money committed, the more likely I will need additional conversations.</li>
             <li className="pl-4 border-l border-stone-200"><strong className="text-[#1A2F25] font-medium font-serif block mb-1">Step 4</strong> We both sign a YC SAFE, and I write you a check.</li>
@@ -120,12 +129,7 @@ export const blogPosts: BlogPost[] = [
 
         <section>
           <h3 className="text-2xl font-medium mb-4 font-serif text-[#1A2F25] italic">Contact</h3>
-          <p className="text-[#44403C] font-light mb-2">Founders usually communicate with me by email. Linkedin is a reasonable way to make initial contact, but I do not use its messaging. It is pretty common for my portfolio founders to text when something fast-paced is happening.</p>
-          <ul className="list-disc pl-5 marker:text-stone-300 text-[#44403C] font-light">
-            <li>email: <i>mylastname</i>@gmail.com. (Note: Replace <i>mylastname</i> with my last name. It is the same as my Twitter username)</li>
-            <li>twitter: <a href="https://twitter.com/glennon">@glennon</a></li>
-            <li>text: I'll send you my number post-investment</li>
-          </ul>
+          <p className="text-[#44403C] font-light">Since 2026, I only invest in companies with a warm introduction from a friend, acquaintance, or colleague. I no longer accept unsolicited pitch emails, and I am no longer on LinkedIn or Twitter.</p>
         </section>
       </div>
     )
