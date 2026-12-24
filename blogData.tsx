@@ -9,6 +9,15 @@ export const blogPosts: BlogPost[] = [
     content: (
       <div className="space-y-10">
         <section>
+          <div className="bg-[#fcf8f2] p-6 rounded-sm border border-[#eaddcf]">
+            <strong className="text-stone-800 uppercase tracking-widest text-xs block mb-2 font-bold">Update &mdash; 24 December 2026</strong>
+            <p className="text-[#44403C] font-light mb-0">
+              AI coding tools have advanced by leaps and bounds since August 2026. I've since graduated from playful experiments like Fox Run to more practical applications&mdash;currently focused on <a href="https://geysertimes.org/">GeyserTimes</a> and geyser behavior analysis.
+            </p>
+          </div>
+        </section>
+
+        <section>
           <h3 className="text-2xl font-medium mb-4 font-serif text-[#1A2F25] italic">Fox Run</h3>
           <p className="text-[#44403C] font-light mb-4">
             I vibe-coded an original, retro-style, browser game called Fox Run. It is inspired by 80s classics Pac-Man and Rally-X. In Fox Run, you play as a fox trying to collect berries while evading some not-so-friendly red dogs.
@@ -36,13 +45,6 @@ export const blogPosts: BlogPost[] = [
               <b>Play Fox Run</b>
             </a>
           </p>
-
-          <div className="bg-[#fcf8f2] p-6 rounded-sm border border-[#eaddcf] mt-8">
-            <strong className="text-stone-800 uppercase tracking-widest text-xs block mb-2 font-bold">Update &mdash; 24 December 2026</strong>
-            <p className="text-[#44403C] font-light mb-0">
-              AI coding tools have advanced by leaps and bounds since August 2026. I've since graduated from playful experiments like Fox Run to more practical applications&mdash;currently focused on <a href="https://geysertimes.org/">GeyserTimes</a> and geyser behavior analysis.
-            </p>
-          </div>
         </section>
       </div>
     )
